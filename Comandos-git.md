@@ -14,6 +14,9 @@ Crea una rama con el nombre
 **git commit -m "[mensaje]"**
 Crea un commit ocn el mensaje/titulo del futuro pull request
 
+**git add [archivo1] [archivo2] ...**
+Agrega los archivos a agregar al commit
+
 **git pull**
 Nos trae las ultimas modificaciones
 (Puede que nos recomiende usar git pull --origin ....) -> copiar ese codigo y pegarlo
