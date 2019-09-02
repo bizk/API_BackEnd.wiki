@@ -2,7 +2,7 @@ Lista de comandos utiles:
 
 Importante, tener en cuenta que toda operacion que hagamos es influenciada por la rama en la que estemos parados a la hora de realizar una operacion, es decir. Si creamos una nueva rama, esta sera creada en base a la rama en la que estamos parados a la hora de crear dicha rama.
 
-**git checkout **
+**git checkout**
 cambia de rama
 
 **git checkout -b [nombre]**
