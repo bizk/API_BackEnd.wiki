@@ -3,6 +3,9 @@
 
 ***
 
+**DOCKER REPO**
+`bizk/api_ms_sql_server`
+
 **DOCKER LOGIN**
 `docker login -u "myusername" -p "mypassword" docker.io`
 
